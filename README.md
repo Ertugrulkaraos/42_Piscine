@@ -11,15 +11,7 @@ Tüm kodlar **42 Norminette** standartlarına uygun olarak yazılmıştır:
 
 ---
 
-### **Neden Bu README Etkili?**
-1.  **Rozetler (Badges):** Sayfanın en üstündeki renkli rozetler, projenin profesyonel görünmesini sağlar.
-2.  **Tablo Yapısı:** Hangi klasörde ne olduğunu Google robotları ve diğer kullanıcılar saniyeler içinde anlar.
-3.  **Keywords:** "42 Istanbul", "C Programming", "Norminette" gibi anahtar kelimeler Chrome aramalarında öne çıkmana yardımcı olur.
-4.  **Temizlik:** Markdown standartlarına tam uygundur, MacBook M2 ekranında harika görünür.
 
-B42 İstanbul Piscine sürecindeki **C_00** projelerin için profesyonel, açıklayıcı ve Google aramalarında (SEO) seni öne çıkaracak bir `README.md` içeriği hazırladım. Bu içeriği kopyalayıp ana dizindeki `README.md` dosyanın içine yapıştırabilirsin.
-
----
 
 # 42 Istanbul Piscine - C_00 Module
 
